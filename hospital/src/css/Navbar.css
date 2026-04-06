@@ -1,0 +1,101 @@
+.navbar {
+  background: #0c2a45;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 50px;
+ position: sticky;
+ top: 0px;
+ z-index: 2000;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.banner, 
+.services-container,
+.about-mediket,
+.testimonials,
+.pricing {
+  margin-top: 80px; 
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  background: #1fb6ff;
+  color: #fff;
+  font-weight: bold;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.logo h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-links li:hover {
+  color: #1fb6ff;
+}
+
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.btn {
+  background: #1fb6ff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0d8ce0;
+}
+
+.menu-icon {
+  background: #1fb6ff;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.nav-links a {
+  color: white;          
+  text-decoration: none;  
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #007bff;        
+}
+.nav-links a.active {
+  color: #007bff;
+}
